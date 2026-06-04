@@ -18,6 +18,8 @@ from app.core.exceptions import register_exception_handlers
 from app.core.http import AuthRateLimitMiddleware, RequestContextMiddleware
 from app.utils.responses import success_response
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 API_DESCRIPTION = (

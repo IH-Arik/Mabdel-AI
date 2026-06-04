@@ -9,6 +9,8 @@ from Dashboard.app.core.database import close_database_connection
 from Dashboard.app.core.exceptions import register_exception_handlers
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     yield
